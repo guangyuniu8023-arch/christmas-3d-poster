@@ -1,0 +1,128 @@
+[
+  {
+    "file": "ArchivoBlack-Regular.ttf",
+    "family": "Archivo Black",
+    "style": "Regular",
+    "bytes": 87996,
+    "license": "SIL OFL 1.1"
+  },
+  {
+    "file": "BebasNeue-Regular.ttf",
+    "family": "Bebas Neue",
+    "style": "Regular",
+    "bytes": 56136,
+    "license": "SIL OFL 1.1"
+  },
+  {
+    "file": "Cinzel-Bold.ttf",
+    "family": "Cinzel",
+    "style": "Bold",
+    "bytes": 46124,
+    "license": "SIL OFL 1.1"
+  },
+  {
+    "file": "CormorantGaramond-Bold.ttf",
+    "family": "Cormorant Garamond",
+    "style": "Bold",
+    "bytes": 289992,
+    "license": "SIL OFL 1.1"
+  },
+  {
+    "file": "IBMPlexMono-SemiBold.ttf",
+    "family": "IBM Plex Mono SemiBold",
+    "style": "Regular",
+    "bytes": 133324,
+    "license": "SIL OFL 1.1"
+  },
+  {
+    "file": "Inter-ExtraBold.ttf",
+    "family": "Inter",
+    "style": "ExtraBold",
+    "bytes": 327324,
+    "license": "SIL OFL 1.1"
+  },
+  {
+    "file": "Inter-SemiBold.ttf",
+    "family": "Inter",
+    "style": "SemiBold",
+    "bytes": 326048,
+    "license": "SIL OFL 1.1"
+  },
+  {
+    "file": "JetBrainsMono-Bold.ttf",
+    "family": "JetBrains Mono",
+    "style": "Bold",
+    "bytes": 112092,
+    "license": "SIL OFL 1.1"
+  },
+  {
+    "file": "Montserrat-Bold.ttf",
+    "family": "Montserrat",
+    "style": "Bold",
+    "bytes": 181028,
+    "license": "SIL OFL 1.1"
+  },
+  {
+    "file": "NotoSansSC-Black.ttf",
+    "family": "Noto Sans SC",
+    "style": "Black",
+    "bytes": 10540264,
+    "license": "SIL OFL 1.1"
+  },
+  {
+    "file": "NotoSansSC-Bold.ttf",
+    "family": "Noto Sans SC",
+    "style": "Bold",
+    "bytes": 10549020,
+    "license": "SIL OFL 1.1"
+  },
+  {
+    "file": "NotoSerifSC-Bold.ttf",
+    "family": "Noto Serif SC",
+    "style": "Bold",
+    "bytes": 14806580,
+    "license": "SIL OFL 1.1"
+  },
+  {
+    "file": "Orbitron-Black.ttf",
+    "family": "Orbitron",
+    "style": "Black",
+    "bytes": 16884,
+    "license": "SIL OFL 1.1"
+  },
+  {
+    "file": "Oswald-Bold.ttf",
+    "family": "Oswald",
+    "style": "Bold",
+    "bytes": 86416,
+    "license": "SIL OFL 1.1"
+  },
+  {
+    "file": "PlayfairDisplay-Black.ttf",
+    "family": "Playfair Display",
+    "style": "Black",
+    "bytes": 123532,
+    "license": "SIL OFL 1.1"
+  },
+  {
+    "file": "SpaceGrotesk-Bold.ttf",
+    "family": "Space Grotesk",
+    "style": "Bold",
+    "bytes": 69308,
+    "license": "SIL OFL 1.1"
+  },
+  {
+    "file": "Syne-ExtraBold.ttf",
+    "family": "Syne",
+    "style": "ExtraBold",
+    "bytes": 52868,
+    "license": "SIL OFL 1.1"
+  },
+  {
+    "file": "ZCOOLXiaoWei-Regular.ttf",
+    "family": "ZCOOL XiaoWei",
+    "style": "Regular",
+    "bytes": 6302244,
+    "license": "SIL OFL 1.1"
+  }
+]
